@@ -1,3 +1,4 @@
+```
 .header { // tags, classes and ids should always have a gap between them and the previous property or tag
 
     h1 {
@@ -46,3 +47,4 @@
 
   // Failure to comply with these rules will result in severe punishment.
   // Punishments range from minor rollicking to death by bludgening.
+```
